@@ -12,6 +12,7 @@ I am currently a 2nd-year PhD student at [Shanghai Jiao Tong University](https:/
 My research interests lie in Computer Vision and Multimodal Learning. If you'd like to collaborate or have any questions, feel free to reach out to me via email or WeChat.
 
 ## 🚀News
+- [2026.05] SoccerMaster was selected as an **Award Candidate** at CVPR 2026!
 - [2026.04] SoccerMaster has been accepted as an **Oral Presentation** in CVPR 2026!
 
 
@@ -23,7 +24,7 @@ My research interests lie in Computer Vision and Multimodal Learning. If you'd l
   <div style="flex: 2;">
     <h4 style="margin-top: 0; margin-bottom: 4px;">SoccerMaster: A Vision Foundation Model for Soccer Understanding</h4>
     <h4 style="margin: 4px 0; font-weight: normal;"><strong>Haolin Yang</strong>, Jiayuan Rao, Haoning Wu, Weidi Xie</h4>
-    <h4 style="margin: 4px 0; font-weight: normal;"><em>CVPR</em>, 2026, <strong>Oral</strong></h4>
+    <h4 style="margin: 4px 0; font-weight: normal;"><em>CVPR</em>, 2026, <strong>Oral | Award Candidate</strong></h4>
     <h4 style="margin: 4px 0; font-weight: normal;">
       <a href="https://haolinyang-hlyang.github.io/SoccerMaster/" style="margin-right: 5px;">[Project Page]</a>
       <a href="https://github.com/haolinyang-hlyang/SoccerMaster" style="margin-right: 5px;">[Code]</a>
