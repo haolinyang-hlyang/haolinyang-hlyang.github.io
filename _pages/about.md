@@ -12,8 +12,8 @@ I am currently a 2nd-year PhD student at [Shanghai Jiao Tong University](https:/
 My research interests lie in Computer Vision and Multimodal Learning. If you'd like to collaborate or have any questions, feel free to reach out to me via email or WeChat.
 
 ## 🚀News
-- [2026.05] SoccerMaster was selected as an **Award Candidate** at CVPR 2026!
-- [2026.04] SoccerMaster has been accepted as an **Oral Presentation** in CVPR 2026!
+- [2026.05] SoccerMaster has been selected as an **Award Candidate** at CVPR 2026!
+- [2026.04] SoccerMaster has been selected for an **Oral Presentation** at CVPR 2026!
 
 
 ## 📄Publications
